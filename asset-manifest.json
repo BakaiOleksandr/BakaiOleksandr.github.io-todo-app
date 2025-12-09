@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/BakaiOleksandr.github.io-todo-app/static/css/main.da27c1c3.css",
+    "main.js": "/BakaiOleksandr.github.io-todo-app/static/js/main.83bb8040.js",
+    "index.html": "/BakaiOleksandr.github.io-todo-app/index.html",
+    "main.da27c1c3.css.map": "/BakaiOleksandr.github.io-todo-app/static/css/main.da27c1c3.css.map",
+    "main.83bb8040.js.map": "/BakaiOleksandr.github.io-todo-app/static/js/main.83bb8040.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.da27c1c3.css",
+    "static/js/main.83bb8040.js"
+  ]
+}
